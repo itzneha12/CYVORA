@@ -256,7 +256,7 @@ class APIValidationTests(unittest.TestCase):
         self.client = app.test_client()
 
     def test_health_route(self):
-        response = self.client.get("/")
+       response = self.client.get("/health")
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.get_json()["project"], "CYVORA")
 
