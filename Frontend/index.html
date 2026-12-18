@@ -308,6 +308,16 @@
         <span class="footer-copy">© 2026 CYVORA. Preliminary security analysis only.</span>
     </footer>
 
+       <script>
+        const isLocalLiveServer =
+            ["localhost", "127.0.0.1"].includes(window.location.hostname) &&
+            ["5500", "5501"].includes(window.location.port);
+
+        if (!isLocalLiveServer) {
+            window.CYVORA_API_URL = window.location.origin;
+        }
+    </script>
+
     <script src="script.js"></script>
 </body>
 
