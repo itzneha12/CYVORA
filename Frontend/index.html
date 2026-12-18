@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYVORA | Think Before You Trust</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="navbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">C</span>
+            <span>CYVORA<span class="brand-dot">.</span></span>
+        </a>
+
+        <nav>
+            <a href="#scanner">Scanner</a>
+            <a href="#how-it-works">How it works</a>
+        </nav>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    YOUR DIGITAL SAFETY COMPANION
+                </div>
+
+                <h1>
+                    Think Before<br>
+                    You <span class="gradient-text">Trust.</span>
+                </h1>
+
+                <p class="hero-description">
+                    The internet moves fast. Your safety should move faster.
+                    Check suspicious messages, links and QR codes before
+                    interacting with them.
+                </p>
+
+                <a href="#scanner" class="primary-button">
+                    Start scanning <span>↗</span>
+                </a>
+
+                <div class="hero-note">
+                    <span class="shield-symbol">✦</span>
+                    Analyze first. Interact later.
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+
+                <div class="visual-card">
+                    <div class="visual-top">
+                        <span class="mini-label">CYVORA SECURITY</span>
+                        <span class="visual-live"><i></i> ACTIVE</span>
+                    </div>
+
+                    <div class="shield-graphic">
+                        <div class="shield-glow"></div>
+                        <svg viewBox="0 0 120 140" fill="none">
+                            <path d="M60 7 L105 24 V62 C105 94 84 117 60 132 C36 117 15 94 15 62 V24 L60 7Z"
+                                stroke="url(#shieldGradient)" stroke-width="4" />
+                            <path d="M42 68 L54 80 L80 51" stroke="#65E8FF" stroke-width="5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="shieldGradient" x1="15" y1="7" x2="105" y2="132">
+                                    <stop stop-color="#55E5FF" />
+                                    <stop offset="1" stop-color="#5878FF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <div class="visual-caption">YOUR SAFETY. OUR PRIORITY.</div>
+
+                    <div class="visual-bottom">
+                        <div>
+                            <span class="visual-number">03</span>
+                            <span class="visual-small">INPUT TYPES</span>
+                        </div>
+                        <div>
+                            <span class="visual-number">01</span>
+                            <span class="visual-small">MISSION</span>
+                        </div>
+                        <div>
+                            <span class="visual-number">24/7</span>
+                            <span class="visual-small">AWARENESS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-top">
+                    <span class="tag-icon cyan">⌁</span>
+                    Threat awareness
+                </div>
+
+                <div class="floating-tag tag-bottom">
+                    <span class="tag-icon red">✳</span>
+                    Stay one step ahead
+                </div>
+            </div>
+        </section>
+
+        <section class="scanner-section" id="scanner">
+
+            <div class="section-heading">
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    THE CYVORA SCANNER
+                </div>
+                <h2>What do you want to <span class="gradient-text">check?</span></h2>
+                <p>Choose an input type and let CYVORA examine it for warning signs.</p>
+            </div>
+
+            <div class="scanner-layout">
+
+                <div class="scanner-card">
+                    <div class="scanner-tabs">
+                        <button class="tab active" data-type="message">
+                            <span>✉</span> Message
+                        </button>
+                        <button class="tab" data-type="url">
+                            <span>↗</span> URL
+                        </button>
+                        <button class="tab" data-type="qr">
+                            <span>▦</span> QR Code
+                        </button>
+                    </div>
+
+                    <div class="scanner-body">
+
+                        <div class="input-panel active" id="message-panel">
+                            <label for="messageInput">PASTE YOUR MESSAGE</label>
+                            <textarea id="messageInput"
+                                placeholder="Paste a suspicious SMS, email or message here..."></textarea>
+                            <div class="input-hint">
+                                <span>✦</span> Your message is analyzed for suspicious patterns.
+                            </div>
+                        </div>
+
+                        <div class="input-panel" id="url-panel">
+                            <label for="urlInput">ENTER THE URL</label>
+                            <div class="url-input-wrap">
+                                <span>↗</span>
+                                <input type="text" id="urlInput" placeholder="https://example.com">
+                            </div>
+                            <div class="input-hint">
+                                <span>✦</span> CYVORA checks URL structure and warning signs.
+                            </div>
+                        </div>
+
+                        <div class="input-panel" id="qr-panel">
+                            <label>UPLOAD A QR CODE IMAGE</label>
+                            <label for="qrInput" class="upload-area" id="uploadArea">
+                                <div class="upload-icon">▦</div>
+                                <strong>Drop your QR image here</strong>
+                                <span>or click to browse your files</span>
+                                <small>PNG, JPG or JPEG</small>
+                                <input type="file" id="qrInput"
+                                    accept=".png,.jpg,.jpeg,.bmp,image/png,image/jpeg,image/bmp">
+                            </label>
+                            <div class="file-selected" id="fileSelected"></div>
+                            <div class="input-hint">
+                                <span>✦</span> QR content is decoded without opening its destination.
+                            </div>
+                        </div>
+
+                        <div class="scanner-actions">
+                            <span class="privacy-note">
+                                <span>◈</span> Analysis runs through your CYVORA backend
+                            </span>
+                            <button type="button" class="analyze-button" id="analyzeButton">
+                                Analyze now <span>→</span>
+                            </button>
+                        </div>
+
+                        <div class="loading-state" id="loadingState">
+                            <div class="loader"></div>
+                            <span>Examining your input...</span>
+                        </div>
+
+                        <div class="error-message" id="errorMessage" role="alert"></div>
+                    </div>
+                </div>
+
+                <aside class="info-card">
+                    <div class="info-icon">◈</div>
+                    <span class="mini-label">WHY CYVORA?</span>
+                    <h3>Don't trust blindly. <span class="gradient-text">Verify.</span></h3>
+                    <p>Understand potential risks before clicking, replying or sharing information.</p>
+
+                    <div class="info-feature">
+                        <span class="feature-check">✓</span>
+                        <div>
+                            <strong>Warning detection</strong>
+                            <small>Identify configured suspicious patterns.</small>
+                        </div>
+                    </div>
+
+                    <div class="info-feature">
+                        <span class="feature-check">✓</span>
+                        <div>
+                            <strong>Clear explanations</strong>
+                            <small>Understand why a warning appeared.</small>
+                        </div>
+                    </div>
+
+                    <div class="info-feature">
+                        <span class="feature-check">✓</span>
+                        <div>
+                            <strong>Safer decisions</strong>
+                            <small>Get practical safety recommendations.</small>
+                        </div>
+                    </div>
+
+                    <div class="info-footer">
+                        <span class="status-dot"></span>
+                        BUILT FOR A SAFER INTERNET
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="results-section" id="resultsSection" hidden>
+            <div class="results-heading">
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        ANALYSIS COMPLETE
+                    </div>
+                    <h2>Your security <span class="gradient-text">report.</span></h2>
+                </div>
+                <button class="reset-button" id="resetButton">↻ New scan</button>
+            </div>
+
+            <div id="resultsContent"></div>
+        </section>
+
+        <section class="how-section" id="how-it-works">
+            <div class="section-heading">
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    SIMPLE. SMART. SAFER.
+                </div>
+                <h2>How CYVORA <span class="gradient-text">works.</span></h2>
+                <p>Three simple steps to make more informed online decisions.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <div class="step-icon">↗</div>
+                    <h3>Submit</h3>
+                    <p>Paste a message, enter a link or upload a QR code image.</p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <div class="step-icon">⌕</div>
+                    <h3>Analyze</h3>
+                    <p>CYVORA examines your input using its configured detection rules.</p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <div class="step-icon">✧</div>
+                    <h3>Understand</h3>
+                    <p>Review the warning signs and get recommendations for safer actions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom-banner">
+            <div>
+                <span class="mini-label">A SMALL CHECK CAN MAKE A BIG DIFFERENCE</span>
+                <h2>Pause. Check. <span class="gradient-text">Protect.</span></h2>
+            </div>
+            <a href="#scanner" class="banner-button">Check something →</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#" class="brand footer-brand">
+            <span class="brand-icon">C</span>
+            <span>CYVORA<span class="brand-dot">.</span></span>
+        </a>
+        <p>Think Before You Trust.</p>
+        <span class="footer-copy">© 2026 CYVORA. Preliminary security analysis only.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
